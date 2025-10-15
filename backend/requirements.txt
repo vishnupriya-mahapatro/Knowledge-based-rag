@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+sentence-transformers
+faiss-cpu
+pypdf
+langchain-text-splitters
+rank-bm25
+requests
+streamlit
